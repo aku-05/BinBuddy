@@ -16,6 +16,7 @@ import com.example.binbuddy.databinding.ActivityHistoryBinding
 import com.example.binbuddy.model.BinCategory
 import com.example.binbuddy.model.ScanItem
 import com.example.binbuddy.viewmodel.HistoryViewModel
+
 class HistoryActivity : AppCompatActivity() {
     lateinit var binding: ActivityHistoryBinding
     private lateinit var viewModel: HistoryViewModel

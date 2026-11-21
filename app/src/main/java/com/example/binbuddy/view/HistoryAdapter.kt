@@ -11,8 +11,9 @@ import com.example.binbuddy.model.ScanItem
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
-class HistoryAdapter(private val onLongClick: (ScanItem) -> Unit)
-    : RecyclerView.Adapter<HistoryAdapter.ScanViewHolder>() {
+
+class HistoryAdapter(private val onLongClick: (ScanItem) -> Unit) :
+    RecyclerView.Adapter<HistoryAdapter.ScanViewHolder>() {
 
     private var scans = listOf<ScanItem>()
     private val dateFormat = SimpleDateFormat("MMM d, h:mm a", Locale.getDefault())

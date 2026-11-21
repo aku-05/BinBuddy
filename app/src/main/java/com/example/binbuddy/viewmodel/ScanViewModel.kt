@@ -20,6 +20,7 @@ import java.io.File
 import java.io.FileOutputStream
 import kotlin.math.max
 import kotlin.math.min
+
 class ScanViewModel(application: Application) : AndroidViewModel(application) {
 
     var isLoading = MutableLiveData<Boolean>(false)

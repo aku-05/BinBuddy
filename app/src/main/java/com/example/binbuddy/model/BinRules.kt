@@ -69,36 +69,194 @@ object BinRules {
     // ---------- the rules (checked from top to bottom) ----------
     private val rules = listOf(
         // Special drop-off first, because putting these in a bin is dangerous
-        BinRule(listOf("Battery"), "Used battery", "Lithium / alkaline", BinCategory.SPECIAL, batterySteps),
-        BinRule(listOf("Mobile phone", "Cell phone", "Phone", "Smartphone"), "Old phone", "Electronics", BinCategory.SPECIAL, electronicSteps),
-        BinRule(listOf("Computer", "Laptop", "Tablet computer", "Television", "Monitor", "Computer keyboard", "Keyboard", "Gadget", "Electronic device"), "Electronics", "Mixed materials", BinCategory.SPECIAL, electronicSteps),
-        BinRule(listOf("Light bulb", "Lamp"), "Light bulb", "Glass and metal", BinCategory.SPECIAL, hazardSteps),
-        BinRule(listOf("Paint", "Aerosol", "Spray can", "Medicine", "Pill", "Syringe"), "Hazardous item", "Chemicals", BinCategory.SPECIAL, hazardSteps),
+        BinRule(
+            listOf("Battery"),
+            "Used battery",
+            "Lithium / alkaline",
+            BinCategory.SPECIAL,
+            batterySteps
+        ),
+        BinRule(
+            listOf("Mobile phone", "Cell phone", "Phone", "Smartphone"),
+            "Old phone",
+            "Electronics",
+            BinCategory.SPECIAL,
+            electronicSteps
+        ),
+        BinRule(
+            listOf(
+                "Computer",
+                "Laptop",
+                "Tablet computer",
+                "Television",
+                "Monitor",
+                "Computer keyboard",
+                "Keyboard",
+                "Gadget",
+                "Electronic device"
+            ), "Electronics", "Mixed materials", BinCategory.SPECIAL, electronicSteps
+        ),
+        BinRule(
+            listOf("Light bulb", "Lamp"),
+            "Light bulb",
+            "Glass and metal",
+            BinCategory.SPECIAL,
+            hazardSteps
+        ),
+        BinRule(
+            listOf("Paint", "Aerosol", "Spray can", "Medicine", "Pill", "Syringe"),
+            "Hazardous item",
+            "Chemicals",
+            BinCategory.SPECIAL,
+            hazardSteps
+        ),
 
         // Recycling
-        BinRule(listOf("Bottle", "Plastic bottle", "Water bottle", "Drink", "Juice", "Soft drink",
-            "Bottled water", "Beverage", "Tableware"),
-            "Plastic bottle", "PET plastic", BinCategory.RECYCLING, rinseSteps),
-        BinRule(listOf("Tin can", "Can", "Aluminum can", "Beverage can", "Soda", "Tin"), "Metal can", "Aluminum / steel", BinCategory.RECYCLING, metalSteps),
-        BinRule(listOf("Jar", "Mason jar", "Wine bottle", "Beer bottle", "Glass bottle"), "Glass jar", "Glass", BinCategory.RECYCLING, glassSteps),
-        BinRule(listOf("Cardboard", "Box", "Carton", "Package", "Paper bag"), "Cardboard box", "Cardboard", BinCategory.RECYCLING, paperSteps),
-        BinRule(listOf("Paper", "Newspaper", "Envelope", "Magazine", "Book", "Document"), "Paper", "Paper", BinCategory.RECYCLING, paperSteps),
-        BinRule(listOf("Plastic", "Container", "Tupperware", "Yogurt"), "Plastic container", "Plastic #1–#7", BinCategory.RECYCLING, rinseSteps),
+        BinRule(
+            listOf(
+                "Bottle", "Plastic bottle", "Water bottle", "Drink", "Juice", "Soft drink",
+                "Bottled water", "Beverage", "Tableware"
+            ),
+            "Plastic bottle", "PET plastic", BinCategory.RECYCLING, rinseSteps
+        ),
+        BinRule(
+            listOf("Tin can", "Can", "Aluminum can", "Beverage can", "Soda", "Tin"),
+            "Metal can",
+            "Aluminum / steel",
+            BinCategory.RECYCLING,
+            metalSteps
+        ),
+        BinRule(
+            listOf("Jar", "Mason jar", "Wine bottle", "Beer bottle", "Glass bottle"),
+            "Glass jar",
+            "Glass",
+            BinCategory.RECYCLING,
+            glassSteps
+        ),
+        BinRule(
+            listOf("Cardboard", "Box", "Carton", "Package", "Paper bag"),
+            "Cardboard box",
+            "Cardboard",
+            BinCategory.RECYCLING,
+            paperSteps
+        ),
+        BinRule(
+            listOf("Paper", "Newspaper", "Envelope", "Magazine", "Book", "Document"),
+            "Paper",
+            "Paper",
+            BinCategory.RECYCLING,
+            paperSteps
+        ),
+        BinRule(
+            listOf("Plastic", "Container", "Tupperware", "Yogurt"),
+            "Plastic container",
+            "Plastic #1–#7",
+            BinCategory.RECYCLING,
+            rinseSteps
+        ),
 
         // Compost
-        BinRule(listOf("Fruit", "Apple", "Banana", "Orange", "Citrus", "Lemon", "Grape", "Berry", "Strawberry", "Pear"), "Fruit scraps", "Food waste", BinCategory.COMPOST, compostSteps),
-        BinRule(listOf("Vegetable", "Carrot", "Potato", "Lettuce", "Salad", "Tomato", "Leaf vegetable"), "Vegetable scraps", "Food waste", BinCategory.COMPOST, compostSteps),
-        BinRule(listOf("Food", "Bread", "Pizza", "Sandwich", "Meal", "Rice", "Pasta", "Meat", "Cheese", "Cookie", "Cake", "Baked goods", "Fast food", "Egg"), "Food waste", "Food waste", BinCategory.COMPOST, compostSteps),
-        BinRule(listOf("Coffee", "Tea"), "Coffee grounds / tea", "Food waste", BinCategory.COMPOST, compostSteps),
-        BinRule(listOf("Plant", "Flower", "Leaf", "Houseplant", "Grass", "Branch", "Wood"), "Yard waste", "Plant material", BinCategory.COMPOST, compostSteps),
-        BinRule(listOf("Napkin", "Tissue", "Paper towel"), "Paper towel / napkin", "Soiled paper", BinCategory.COMPOST, compostSteps),
+        BinRule(
+            listOf(
+                "Fruit",
+                "Apple",
+                "Banana",
+                "Orange",
+                "Citrus",
+                "Lemon",
+                "Grape",
+                "Berry",
+                "Strawberry",
+                "Pear"
+            ), "Fruit scraps", "Food waste", BinCategory.COMPOST, compostSteps
+        ),
+        BinRule(
+            listOf(
+                "Vegetable",
+                "Carrot",
+                "Potato",
+                "Lettuce",
+                "Salad",
+                "Tomato",
+                "Leaf vegetable"
+            ), "Vegetable scraps", "Food waste", BinCategory.COMPOST, compostSteps
+        ),
+        BinRule(
+            listOf(
+                "Food",
+                "Bread",
+                "Pizza",
+                "Sandwich",
+                "Meal",
+                "Rice",
+                "Pasta",
+                "Meat",
+                "Cheese",
+                "Cookie",
+                "Cake",
+                "Baked goods",
+                "Fast food",
+                "Egg"
+            ), "Food waste", "Food waste", BinCategory.COMPOST, compostSteps
+        ),
+        BinRule(
+            listOf("Coffee", "Tea"),
+            "Coffee grounds / tea",
+            "Food waste",
+            BinCategory.COMPOST,
+            compostSteps
+        ),
+        BinRule(
+            listOf("Plant", "Flower", "Leaf", "Houseplant", "Grass", "Branch", "Wood"),
+            "Yard waste",
+            "Plant material",
+            BinCategory.COMPOST,
+            compostSteps
+        ),
+        BinRule(
+            listOf("Napkin", "Tissue", "Paper towel"),
+            "Paper towel / napkin",
+            "Soiled paper",
+            BinCategory.COMPOST,
+            compostSteps
+        ),
 
         // Garbage
-        BinRule(listOf("Cup", "Mug", "Coffee cup", "Disposable cup"), "Disposable cup", "Lined paper / plastic", BinCategory.GARBAGE, garbageSteps),
-        BinRule(listOf("Plastic bag", "Bag", "Shopping bag", "Wrapper", "Chip", "Snack"), "Bag / wrapper", "Soft plastic", BinCategory.GARBAGE, garbageSteps),
-        BinRule(listOf("Styrofoam", "Foam"), "Foam container", "Polystyrene", BinCategory.GARBAGE, garbageSteps),
-        BinRule(listOf("Cutlery", "Fork", "Spoon", "Straw"), "Plastic cutlery / straw", "Mixed plastic", BinCategory.GARBAGE, garbageSteps),
-        BinRule(listOf("Toothbrush", "Pen", "Toy", "Sponge", "Diaper"), "Mixed-material item", "Mixed materials", BinCategory.GARBAGE, garbageSteps)
+        BinRule(
+            listOf("Cup", "Mug", "Coffee cup", "Disposable cup"),
+            "Disposable cup",
+            "Lined paper / plastic",
+            BinCategory.GARBAGE,
+            garbageSteps
+        ),
+        BinRule(
+            listOf("Plastic bag", "Bag", "Shopping bag", "Wrapper", "Chip", "Snack"),
+            "Bag / wrapper",
+            "Soft plastic",
+            BinCategory.GARBAGE,
+            garbageSteps
+        ),
+        BinRule(
+            listOf("Styrofoam", "Foam"),
+            "Foam container",
+            "Polystyrene",
+            BinCategory.GARBAGE,
+            garbageSteps
+        ),
+        BinRule(
+            listOf("Cutlery", "Fork", "Spoon", "Straw"),
+            "Plastic cutlery / straw",
+            "Mixed plastic",
+            BinCategory.GARBAGE,
+            garbageSteps
+        ),
+        BinRule(
+            listOf("Toothbrush", "Pen", "Toy", "Sponge", "Diaper"),
+            "Mixed-material item",
+            "Mixed materials",
+            BinCategory.GARBAGE,
+            garbageSteps
+        )
     )
 
     // used when no rule matches

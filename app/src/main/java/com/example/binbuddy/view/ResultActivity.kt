@@ -15,6 +15,7 @@ import com.example.binbuddy.databinding.ActivityResultBinding
 import com.example.binbuddy.databinding.ItemStepBinding
 import com.example.binbuddy.model.SortResult
 import com.example.binbuddy.viewmodel.ResultViewModel
+
 class ResultActivity : AppCompatActivity() {
     lateinit var binding: ActivityResultBinding
     private lateinit var viewModel: ResultViewModel

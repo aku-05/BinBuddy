@@ -82,14 +82,16 @@ object PhotoLoader {
 
 // draws the little "this week" bar chart (Home + Impact)
 object WeekBars {
-    fun show(context: Context, bars: List<View>, counts: List<Int>, maxHeightDp: Int,
-             normalBar: Int, todayBar: Int) {
+    fun show(
+        context: Context, bars: List<View>, counts: List<Int>, maxHeightDp: Int,
+        normalBar: Int, todayBar: Int
+    ) {
         val biggest = counts.maxOrNull() ?: 0
         val density = context.resources.displayMetrics.density
         val today = ImpactCalculator.todayIndex()
         for (i in bars.indices) {
             val heightDp = if (counts[i] == 0 || biggest == 0) 4
-                           else 10 + (counts[i] * (maxHeightDp - 10)) / biggest
+            else 10 + (counts[i] * (maxHeightDp - 10)) / biggest
             val params = bars[i].layoutParams
             params.height = (heightDp * density).toInt()
             bars[i].layoutParams = params

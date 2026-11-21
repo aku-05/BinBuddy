@@ -1,6 +1,7 @@
 package com.example.binbuddy.model
 
 import androidx.lifecycle.LiveData
+
 class ScanRepository(private val dao: ScanDao) {
 
     val allScans: LiveData<List<ScanItem>> = dao.getAllScans()

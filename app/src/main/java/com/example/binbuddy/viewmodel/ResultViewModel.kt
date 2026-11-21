@@ -12,6 +12,7 @@ import com.example.binbuddy.model.SortResult
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+
 class ResultViewModel(application: Application) : AndroidViewModel(application) {
 
     private val repository: ScanRepository
