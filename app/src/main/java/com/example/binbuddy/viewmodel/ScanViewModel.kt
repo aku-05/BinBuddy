@@ -26,7 +26,7 @@ class ScanViewModel(application: Application) : AndroidViewModel(application) {
     var message = MutableLiveData<String>("")
     var scanOutput = MutableLiveData<ScanOutput?>(null)
 
-    // ML Kit labeler (bundled model = works offline)
+    // ML Kit labeler
     private val labeler = ImageLabeling.getClient(ImageLabelerOptions.DEFAULT_OPTIONS)
 
     // photo taken with the camera

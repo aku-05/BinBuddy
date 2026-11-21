@@ -95,7 +95,7 @@ class ScanActivity : AppCompatActivity() {
         }
     }
 
-    // CameraX: show the live preview and get ready to take a photo
+    // CameraX shows the live preview and get ready to take a photo
     private fun startCamera() {
         val providerFuture = ProcessCameraProvider.getInstance(this)
         providerFuture.addListener({

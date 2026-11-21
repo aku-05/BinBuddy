@@ -38,7 +38,7 @@ object ImpactCalculator {
     }
 
     fun todayIndex(): Int {
-        val day = Calendar.getInstance().get(Calendar.DAY_OF_WEEK)  // Sunday = 1 ... Saturday = 7
+        val day = Calendar.getInstance().get(Calendar.DAY_OF_WEEK)  // Sunday = 1 and Saturday = 7
         return (day + 5) % 7
     }
 
