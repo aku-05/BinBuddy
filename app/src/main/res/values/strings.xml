@@ -13,6 +13,10 @@
     <string name="hint_compost">Often green: food and yard waste</string>
     <string name="hint_garbage">Often black or grey</string>
     <string name="hint_special">Never in a bin. Take it to a depot.</string>
+    <string name="category_recycling">Recycling</string>
+    <string name="category_compost">Compost</string>
+    <string name="category_garbage">Garbage</string>
+    <string name="category_special">Special drop-off</string>
     <!--  Home  -->
     <string name="home_tagline">Small actions. Big difference.</string>
     <string name="home_headline">A little sorting.\nA greener tomorrow.</string>
@@ -68,6 +72,13 @@
     <string name="impact_all_time">All time</string>
     <string name="impact_this_week">This week</string>
     <string name="impact_week_items">%1$d items</string>
+    <string name="day_mon">M</string>
+    <string name="day_tue">T</string>
+    <string name="day_wed">W</string>
+    <string name="day_thu">T</string>
+    <string name="day_fri">F</string>
+    <string name="day_sat">S</string>
+    <string name="day_sun">S</string>
     <!--  Bin guide  -->
     <string name="guide_title">Bin color guide</string>
     <string name="guide_headline">Colors are only a clue.</string>
