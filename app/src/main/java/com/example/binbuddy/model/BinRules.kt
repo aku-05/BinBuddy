@@ -115,17 +115,9 @@ object BinRules {
         BinRule(
             listOf(
                 "Bottle", "Plastic bottle", "Water bottle", "Drink", "Juice", "Soft drink",
-                "Bottled water", "Beverage"
+                "Bottled water", "Beverage", "Tableware"
             ),
             "Plastic bottle", "PET plastic", BinCategory.RECYCLING, rinseSteps
-        ),
-        // can or bottle
-        BinRule(
-            listOf("Tableware"),
-            "Drink container",
-            "Plastic, metal or glass",
-            BinCategory.RECYCLING,
-            rinseSteps
         ),
         BinRule(
             listOf("Tin can", "Can", "Aluminum can", "Beverage can", "Soda", "Tin"),
