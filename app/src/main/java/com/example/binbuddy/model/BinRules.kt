@@ -76,7 +76,9 @@ object BinRules {
         BinRule(listOf("Paint", "Aerosol", "Spray can", "Medicine", "Pill", "Syringe"), "Hazardous item", "Chemicals", BinCategory.SPECIAL, hazardSteps),
 
         // Recycling
-        BinRule(listOf("Bottle", "Plastic bottle", "Water bottle"), "Plastic bottle", "PET plastic", BinCategory.RECYCLING, rinseSteps),
+        BinRule(listOf("Bottle", "Plastic bottle", "Water bottle", "Drink", "Juice", "Soft drink",
+            "Bottled water", "Beverage", "Tableware"),
+            "Plastic bottle", "PET plastic", BinCategory.RECYCLING, rinseSteps),
         BinRule(listOf("Tin can", "Can", "Aluminum can", "Beverage can", "Soda", "Tin"), "Metal can", "Aluminum / steel", BinCategory.RECYCLING, metalSteps),
         BinRule(listOf("Jar", "Mason jar", "Wine bottle", "Beer bottle", "Glass bottle"), "Glass jar", "Glass", BinCategory.RECYCLING, glassSteps),
         BinRule(listOf("Cardboard", "Box", "Carton", "Package", "Paper bag"), "Cardboard box", "Cardboard", BinCategory.RECYCLING, paperSteps),
@@ -95,7 +97,7 @@ object BinRules {
         BinRule(listOf("Cup", "Mug", "Coffee cup", "Disposable cup"), "Disposable cup", "Lined paper / plastic", BinCategory.GARBAGE, garbageSteps),
         BinRule(listOf("Plastic bag", "Bag", "Shopping bag", "Wrapper", "Chip", "Snack"), "Bag / wrapper", "Soft plastic", BinCategory.GARBAGE, garbageSteps),
         BinRule(listOf("Styrofoam", "Foam"), "Foam container", "Polystyrene", BinCategory.GARBAGE, garbageSteps),
-        BinRule(listOf("Cutlery", "Fork", "Spoon", "Straw", "Tableware"), "Plastic cutlery / straw", "Mixed plastic", BinCategory.GARBAGE, garbageSteps),
+        BinRule(listOf("Cutlery", "Fork", "Spoon", "Straw"), "Plastic cutlery / straw", "Mixed plastic", BinCategory.GARBAGE, garbageSteps),
         BinRule(listOf("Toothbrush", "Pen", "Toy", "Sponge", "Diaper"), "Mixed-material item", "Mixed materials", BinCategory.GARBAGE, garbageSteps)
     )
 
