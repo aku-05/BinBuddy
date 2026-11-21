@@ -34,11 +34,11 @@ class ScanViewModel(application: Application) : AndroidViewModel(application) {
     fun analyzeBitmap(photo: Bitmap, rotation: Int) {
         isLoading.value = true
         viewModelScope.launch {
-            // 1. shrink + rotate the photo on a background thread (CPU work)
+            // shrink and rotate the photo
             val ready = withContext(Dispatchers.Default) { prepareBitmap(photo, rotation) }
-            // 2. save it to the phone so History can show it later (file work)
+            // save the photo for History
             val path = withContext(Dispatchers.IO) { savePhoto(ready) }
-            // 3. run ML Kit and wait for the answer
+            // run ML Kit
             try {
                 val image = InputImage.fromBitmap(ready, 0)
                 val labels = labeler.process(image).await()

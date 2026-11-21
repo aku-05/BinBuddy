@@ -46,21 +46,21 @@ dependencies {
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
 
-    // AI/ML – ML Kit Image Labeling (bundled model, works offline)
+    // ML Kit image labeling - bundled
     implementation("com.google.mlkit:image-labeling:17.0.9")
-    // Coroutines (+ .await() for ML Kit tasks)
+    // coroutines
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.8.1")
     implementation("org.jetbrains.kotlinx:kotlinx-coroutines-play-services:1.8.1")
-    // MVVM – ViewModel + LiveData
+    // ViewModel and LiveData
     implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.9.4")
     implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.9.4")
-    // Room database (scan history)
+    // Room
     implementation("androidx.room:room-runtime:2.8.3")
     implementation("androidx.room:room-ktx:2.8.3")
     ksp("androidx.room:room-compiler:2.8.3")
-    // RecyclerView (history list)
+    // RecyclerView
     implementation("androidx.recyclerview:recyclerview:1.4.0")
-    // CameraX (live camera preview)
+    // CameraX
     implementation("androidx.camera:camera-camera2:1.4.1")
     implementation("androidx.camera:camera-lifecycle:1.4.1")
     implementation("androidx.camera:camera-view:1.4.1")

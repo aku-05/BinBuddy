@@ -19,7 +19,7 @@ data class SortResult(
 
 object BinRules {
 
-    // ---------- reusable "Before you bin it" steps ----------
+    // steps shown on the result screen
     private val rinseSteps = listOf(
         Step("Empty it completely", "Pour out any remaining liquid."),
         Step("Give it a quick rinse", "Keep food and liquids out of recycling."),
@@ -66,7 +66,7 @@ object BinRules {
         Step("Choose reusable next time", "Less waste is the best option.")
     )
 
-    // ---------- the rules (checked from top to bottom) ----------
+    // rules are checked from top to bottom
     private val rules = listOf(
         // Special drop-off first, because putting these in a bin is dangerous
         BinRule(
