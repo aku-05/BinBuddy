@@ -14,7 +14,6 @@ import com.google.mlkit.vision.label.ImageLabeling
 import com.google.mlkit.vision.label.defaults.ImageLabelerOptions
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-import kotlinx.coroutines.tasks.await
 import kotlinx.coroutines.withContext
 import java.io.File
 import java.io.FileOutputStream
@@ -39,20 +38,22 @@ class ScanViewModel(application: Application) : AndroidViewModel(application) {
             // save the photo for History
             val path = withContext(Dispatchers.IO) { savePhoto(ready) }
             // run ML Kit
-            try {
-                val image = InputImage.fromBitmap(ready, 0)
-                val labels = labeler.process(image).await()
-                val names = ArrayList<String>()
-                for (label in labels) {
-                    println("ML Kit label: ${label.text} (${label.confidence})")
-                    names.add(label.text)
+            val image = InputImage.fromBitmap(ready, 0)
+            labeler.process(image)
+                .addOnSuccessListener { labels ->
+                    val names = ArrayList<String>()
+                    for (label in labels) {
+                        println("ML Kit label: ${label.text} (${label.confidence})")
+                        names.add(label.text)
+                    }
+                    scanOutput.value = ScanOutput(names, path)
+                    isLoading.value = false
                 }
-                scanOutput.value = ScanOutput(names, path)
-            } catch (e: Exception) {
-                e.printStackTrace()
-                message.value = "Could not read this photo. Please try again."
-            }
-            isLoading.value = false
+                .addOnFailureListener { e ->
+                    println("Image labeling failed: ${e.message}")
+                    message.value = "Could not read this photo. Please try again."
+                    isLoading.value = false
+                }
         }
     }
 
