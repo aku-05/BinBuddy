@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Owner: Pedro – Scan screen (portrait) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bb_dark"
+    android:orientation="vertical"
+    tools:context=".view.ScanActivity">
+
+    <LinearLayout style="@style/BB.TopBar">
+
+        <ImageButton
+            style="@style/BB.IconButton"
+            android:contentDescription="@string/close"
+            android:onClick="onButtonClose"
+            android:src="@drawable/ic_close"
+            app:tint="@color/white" />
+
+        <TextView
+            style="@style/BB.TopBarTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/scan_title"
+            android:textColor="@color/white" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="8dp"
+        android:text="@string/scan_headline"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:layout_marginTop="6dp"
+        android:text="@string/scan_body"
+        android:textColor="@color/bb_on_dark_secondary" />
+
+    <!-- camera preview inside a lime frame -->
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_margin="20dp"
+        android:layout_weight="1">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:cardBackgroundColor="@color/black"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/bb_lime"
+            app:strokeWidth="2dp">
+
+            <androidx.camera.view.PreviewView
+                android:id="@+id/previewView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                app:implementationMode="compatible" />
+        </com.google.android.material.card.MaterialCardView>
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="64dp"
+            android:layout_height="64dp"
+            android:layout_gravity="center"
+            android:indeterminateTint="@color/bb_lime"
+            android:visibility="gone" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/textViewHint"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="20dp"
+        android:text="@string/scan_hint"
+        android:textColor="@color/bb_on_dark_secondary"
+        android:textSize="13sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/bg_pill"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="8dp"
+        android:text="@string/scan_private"
+        android:textAllCaps="true"
+        android:textColor="@color/bb_lime"
+        android:textSize="11sp"
+        android:textStyle="bold" />
+
+    <!-- gallery | shutter | flip -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="20dp"
+        android:gravity="center"
+        android:orientation="horizontal">
+
+        <ImageButton
+            android:id="@+id/buttonGallery"
+            style="@style/BB.IconButton"
+            android:contentDescription="@string/scan_gallery"
+            android:onClick="onButtonGallery"
+            android:src="@drawable/ic_photo"
+            app:tint="@color/white" />
+
+        <ImageButton
+            android:id="@+id/buttonCapture"
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            android:layout_marginHorizontal="56dp"
+            android:background="@drawable/bg_shutter"
+            android:contentDescription="@string/scan_capture"
+            android:onClick="onButtonCapture" />
+
+        <ImageButton
+            android:id="@+id/buttonFlip"
+            style="@style/BB.IconButton"
+            android:contentDescription="@string/scan_flip"
+            android:onClick="onButtonFlip"
+            android:src="@drawable/ic_flip"
+            app:tint="@color/white" />
+    </LinearLayout>
+</LinearLayout>
