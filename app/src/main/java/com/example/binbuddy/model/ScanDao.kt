@@ -6,8 +6,6 @@ import androidx.room.Delete
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
-
-// Owner: Javier – all the SQL for the scan history
 @Dao
 interface ScanDao {
 

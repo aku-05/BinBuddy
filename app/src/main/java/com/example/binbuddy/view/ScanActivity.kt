@@ -24,8 +24,6 @@ import androidx.lifecycle.ViewModelProvider
 import com.example.binbuddy.R
 import com.example.binbuddy.databinding.ActivityScanBinding
 import com.example.binbuddy.viewmodel.ScanViewModel
-
-// Owner: Pedro – camera preview, take photo or pick from gallery
 class ScanActivity : AppCompatActivity() {
     lateinit var binding: ActivityScanBinding
     private lateinit var viewModel: ScanViewModel

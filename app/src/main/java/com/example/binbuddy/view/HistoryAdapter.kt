@@ -11,8 +11,6 @@ import com.example.binbuddy.model.ScanItem
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
-
-// Owner: Javier – one row per saved scan (long-press to delete)
 class HistoryAdapter(private val onLongClick: (ScanItem) -> Unit)
     : RecyclerView.Adapter<HistoryAdapter.ScanViewHolder>() {
 

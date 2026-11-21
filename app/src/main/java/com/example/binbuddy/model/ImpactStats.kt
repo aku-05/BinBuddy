@@ -2,14 +2,13 @@ package com.example.binbuddy.model
 
 import java.util.Calendar
 
-// Owner: Akyikat – numbers shown on the Home and Impact screens
 data class ImpactStats(
     val total: Int = 0,
     val recycling: Int = 0,
     val compost: Int = 0,
     val garbage: Int = 0,
     val special: Int = 0,
-    val weekCounts: List<Int> = listOf(0, 0, 0, 0, 0, 0, 0),   // Monday ... Sunday
+    val weekCounts: List<Int> = listOf(0, 0, 0, 0, 0, 0, 0),
     val weekTotal: Int = 0,
     val latest: ScanItem? = null
 )
@@ -37,8 +36,6 @@ object ImpactCalculator {
             latest = scans.firstOrNull()   // list comes newest first
         )
     }
-
-    // 0 = Monday ... 6 = Sunday
     fun todayIndex(): Int {
         val day = Calendar.getInstance().get(Calendar.DAY_OF_WEEK)  // Sunday = 1 ... Saturday = 7
         return (day + 5) % 7

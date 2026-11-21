@@ -1,5 +1,4 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Owner: Akyikat – Home screen -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
@@ -158,7 +157,7 @@
                         </LinearLayout>
                     </LinearLayout>
 
-                    <!-- mini bar chart: Monday ... Sunday -->
+                    <!-- mini bar chart -->
                     <LinearLayout
                         android:layout_width="112dp"
                         android:layout_height="48dp"

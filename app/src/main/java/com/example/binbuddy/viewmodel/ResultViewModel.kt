@@ -12,8 +12,6 @@ import com.example.binbuddy.model.SortResult
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-
-// Owner: Kamolchanok – turns labels into a bin and saves the scan automatically
 class ResultViewModel(application: Application) : AndroidViewModel(application) {
 
     private val repository: ScanRepository

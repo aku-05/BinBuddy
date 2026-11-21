@@ -1,6 +1,5 @@
 package com.example.binbuddy.model
 
-// Owner: Kamolchanok – content of the Bin color guide screen
 data class GuideItem(
     val color: String,        // "blue", "green", "yellow", "black" or "red"
     val title: String,

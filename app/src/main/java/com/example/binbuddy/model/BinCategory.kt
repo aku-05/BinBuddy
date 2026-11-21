@@ -1,6 +1,6 @@
 package com.example.binbuddy.model
 
-// Owner: Kamolchanok – the 4 bins the app can recommend
+// the 4 bins the app can recommend
 object BinCategory {
     const val RECYCLING = "Recycling"
     const val COMPOST = "Compost"

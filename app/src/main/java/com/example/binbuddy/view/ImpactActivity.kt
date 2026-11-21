@@ -13,8 +13,6 @@ import com.example.binbuddy.databinding.ActivityImpactBinding
 import com.example.binbuddy.model.ImpactStats
 import com.example.binbuddy.viewmodel.ImpactViewModel
 import com.google.android.material.progressindicator.LinearProgressIndicator
-
-// Owner: Akyikat – Your impact (statistics) screen
 class ImpactActivity : AppCompatActivity() {
     lateinit var binding: ActivityImpactBinding
     private lateinit var viewModel: ImpactViewModel

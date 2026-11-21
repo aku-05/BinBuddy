@@ -12,8 +12,6 @@ import com.example.binbuddy.model.ImpactCalculator
 import com.google.android.material.bottomnavigation.BottomNavigationView
 import java.io.File
 
-// Owner: Akyikat – small shared helpers used by several screens
-
 // keys for passing data from Scan to Result
 object Extras {
     const val LABELS = "extra_labels"

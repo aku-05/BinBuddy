@@ -1,11 +1,5 @@
 package com.example.binbuddy.model
 
-// Owner: Kamolchanok – our own rules that turn ML Kit labels into a bin + tips.
-// This is the "uniqueness" part of the proposal.
-//
-// HOW TO ADD A RULE: scan a real item, look in Logcat for "ML Kit label:",
-// then add that exact label word to the keywords of the right rule below.
-
 data class Step(val title: String, val detail: String)
 
 data class BinRule(

@@ -15,8 +15,6 @@ import com.example.binbuddy.databinding.ActivityResultBinding
 import com.example.binbuddy.databinding.ItemStepBinding
 import com.example.binbuddy.model.SortResult
 import com.example.binbuddy.viewmodel.ResultViewModel
-
-// Owner: Kamolchanok – shows which bin + the "Before you bin it" steps
 class ResultActivity : AppCompatActivity() {
     lateinit var binding: ActivityResultBinding
     private lateinit var viewModel: ResultViewModel

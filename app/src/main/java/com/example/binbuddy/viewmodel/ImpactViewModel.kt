@@ -8,8 +8,6 @@ import com.example.binbuddy.model.ImpactCalculator
 import com.example.binbuddy.model.ImpactStats
 import com.example.binbuddy.model.ScanDatabase
 import com.example.binbuddy.model.ScanRepository
-
-// Owner: Akyikat – Impact (stats) screen
 class ImpactViewModel(application: Application) : AndroidViewModel(application) {
 
     private val repository: ScanRepository

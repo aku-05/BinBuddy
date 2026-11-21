@@ -20,8 +20,6 @@ import java.io.File
 import java.io.FileOutputStream
 import kotlin.math.max
 import kotlin.math.min
-
-// Owner: Pedro – runs ML Kit Image Labeling on the photo
 class ScanViewModel(application: Application) : AndroidViewModel(application) {
 
     var isLoading = MutableLiveData<Boolean>(false)

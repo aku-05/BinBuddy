@@ -2,8 +2,6 @@ package com.example.binbuddy.model
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey
-
-// Owner: Javier – one saved scan (one row in the Room table)
 @Entity(tableName = "scan_table")
 data class ScanItem(
     @PrimaryKey(autoGenerate = true)

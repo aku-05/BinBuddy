@@ -12,8 +12,6 @@ import com.example.binbuddy.R
 import com.example.binbuddy.databinding.ActivityAboutBinding
 import com.example.binbuddy.databinding.ItemTeamMemberBinding
 import com.example.binbuddy.viewmodel.AboutViewModel
-
-// Owner: Akyikat – About screen: what the app does + group members (required, 5%)
 class AboutActivity : AppCompatActivity() {
     lateinit var binding: ActivityAboutBinding
     private lateinit var viewModel: AboutViewModel

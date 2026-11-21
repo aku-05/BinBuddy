@@ -11,8 +11,6 @@ import com.example.binbuddy.model.ScanItem
 import com.example.binbuddy.model.ScanRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
-
-// Owner: Javier – History screen: list, search, filter chips, delete
 class HistoryViewModel(application: Application) : AndroidViewModel(application) {
 
     companion object {

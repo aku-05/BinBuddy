@@ -1,6 +1,6 @@
 package com.example.binbuddy.model
 
-// Owner: Akyikat – data for the About screen (required by the project)
+// data for the About screen (required by the project)
 data class TeamMember(val name: String, val studentNumber: String, val section: String)
 
 object AppInfo {
