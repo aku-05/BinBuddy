@@ -1,9 +1,76 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
-    <style name="Base.Theme.BinBuddy" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    <style name="Base.Theme.BinBuddy" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/bb_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondaryContainer">@color/bb_nav_indicator</item>
+        <item name="colorOnSecondaryContainer">@color/bb_primary</item>
+        <item name="android:colorBackground">@color/bb_background</item>
+        <item name="android:windowLightStatusBar">true</item>
     </style>
-
-    <style name="Theme.BinBuddy" parent="Base.Theme.BinBuddy" />
+    <style name="Theme.BinBuddy" parent="Base.Theme.BinBuddy"/>
+    <!--  reusable styles so every screen looks the same  -->
+    <style name="BB"/>
+    <style name="BB.Card" parent="Widget.Material3.CardView.Filled">
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="contentPadding">16dp</item>
+    </style>
+    <style name="BB.Headline">
+        <item name="android:textSize">26sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bb_text</item>
+    </style>
+    <style name="BB.Title">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bb_text</item>
+    </style>
+    <style name="BB.Body">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/bb_text_secondary</item>
+    </style>
+    <style name="BB.Small">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/bb_text_secondary</item>
+    </style>
+    <style name="BB.Overline">
+        <item name="android:textSize">11sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bb_primary</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+    <style name="BB.TopBar">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">56dp</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingStart">8dp</item>
+        <item name="android:paddingEnd">8dp</item>
+    </style>
+    <style name="BB.TopBarTitle">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/bb_text</item>
+        <item name="android:paddingStart">8dp</item>
+    </style>
+    <style name="BB.IconButton">
+        <item name="android:layout_width">48dp</item>
+        <item name="android:layout_height">48dp</item>
+        <item name="android:padding">12dp</item>
+        <item name="android:background">?attr/selectableItemBackgroundBorderless</item>
+        <item name="tint">@color/bb_text</item>
+    </style>
+    <style name="BB.PrimaryButton" parent="Widget.Material3.Button">
+        <item name="android:layout_height">56dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="cornerRadius">16dp</item>
+        <item name="backgroundTint">@color/bb_primary</item>
+    </style>
+    <style name="BB.Rounded">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">14dp</item>
+    </style>
 </resources>

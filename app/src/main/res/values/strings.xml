@@ -1,3 +1,86 @@
 <resources>
     <string name="app_name">BinBuddy</string>
+    <!--  shared  -->
+    <string name="back">Back</string>
+    <string name="info">Bin color guide</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_history">History</string>
+    <string name="nav_impact">Impact</string>
+    <string name="nav_about">About</string>
+    <string name="hint_recycling">Often blue in Canada & the U.S.</string>
+    <string name="hint_compost">Often green: food and yard waste</string>
+    <string name="hint_garbage">Often black or grey</string>
+    <string name="hint_special">Never in a bin. Take it to a depot.</string>
+    <!--  Home  -->
+    <string name="home_tagline">Small actions. Big difference.</string>
+    <string name="home_headline">A little sorting.\nA greener tomorrow.</string>
+    <string name="home_scan_title">Not sure which bin?</string>
+    <string name="home_scan_body">Snap an item. Get a clear answer.</string>
+    <string name="home_scan_button">Scan an item</string>
+    <string name="home_week">Your week so far</string>
+    <string name="home_items_sorted">items sorted</string>
+    <string name="home_last_sorted">Last sorted</string>
+    <string name="home_view_history">View history</string>
+    <string name="home_no_scans">Nothing yet. Scan your first item!</string>
+    <string name="home_guide_title">Find the right bin</string>
+    <string name="home_guide_body">Colors vary. Check your local rules.</string>
+    <!--  Scan  -->
+    <string name="scan_title">Scan an item</string>
+    <string name="scan_headline">One small scan. A better choice.</string>
+    <string name="scan_body">Center one item inside the frame.</string>
+    <string name="scan_hint">Good lighting helps BinBuddy identify your item.</string>
+    <string name="scan_private">On-device AI · Photos stay private</string>
+    <string name="scan_no_permission">Camera permission is off. You can still pick a photo from your gallery.</string>
+    <string name="scan_error">Could not take the photo. Try again.</string>
+    <string name="scan_capture">Take photo</string>
+    <string name="scan_gallery">Pick from gallery</string>
+    <string name="scan_flip">Switch camera</string>
+    <string name="close">Close</string>
+    <!--  Result  -->
+    <string name="result_title">Sorting result</string>
+    <string name="result_identified">Item identified</string>
+    <string name="result_material">Material: %1$s</string>
+    <string name="result_recommended">Recommended bin</string>
+    <string name="result_before">Before you bin it</string>
+    <string name="result_local_title">Your local rules come first.</string>
+    <string name="result_local_body">Acceptance and bin colors vary by municipality.</string>
+    <string name="result_scan_again">Scan another item</string>
+    <string name="result_saved">Saved automatically to your history</string>
+    <!--  History  -->
+    <string name="history_title">Scan history</string>
+    <string name="history_headline">Good habits add up.</string>
+    <string name="history_subtitle">%1$d items sorted. Every choice counts.</string>
+    <string name="history_search">Search your items</string>
+    <string name="history_all">All items</string>
+    <string name="history_empty">No items here yet.</string>
+    <string name="history_footer">Long-press an item to delete it</string>
+    <string name="history_delete_title">Delete this scan?</string>
+    <string name="history_delete_message">%1$s will be removed from your history.</string>
+    <!--  Impact  -->
+    <string name="impact_title">Your impact</string>
+    <string name="impact_headline">See the good you do.</string>
+    <string name="impact_body">One item at a time. One habit that lasts.</string>
+    <string name="impact_total_label">Your all-time total</string>
+    <string name="impact_total_text">items sorted\nacross 4 categories</string>
+    <string name="impact_where">Where it all went</string>
+    <string name="impact_all_time">All time</string>
+    <string name="impact_this_week">This week</string>
+    <string name="impact_week_items">%1$d items</string>
+    <!--  Bin guide  -->
+    <string name="guide_title">Bin color guide</string>
+    <string name="guide_headline">Colors are only a clue.</string>
+    <string name="guide_body">Rules vary by city and municipality.\nAlways check your local guidelines.</string>
+    <string name="guide_note">Your municipality\'s rules always take priority over these common color meanings.</string>
+    <!--  About  -->
+    <string name="about_title">About BinBuddy</string>
+    <string name="about_tagline">Your everyday sorting sidekick.</string>
+    <string name="about_headline">Less guessing. Better sorting.</string>
+    <string name="about_body">Take a photo or choose one from your gallery. Get a disposal category and a useful tip, then follow your progress in History and Impact.</string>
+    <string name="about_private_title">On your phone. Not in the cloud.</string>
+    <string name="about_private_body">Powered by Google ML Kit Image Labeling. Scanning works offline and your photos stay on your device.</string>
+    <string name="about_team">Meet the team</string>
+    <string name="about_group">Group 4</string>
+    <string name="about_footer">INFO-5126 · Mobile Development Advanced</string>
 </resources>

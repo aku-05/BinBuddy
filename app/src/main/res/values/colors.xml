@@ -2,4 +2,29 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <!--  BinBuddy brand  -->
+    <color name="bb_primary">#1E6B3A</color>
+    <color name="bb_lime">#C8F07A</color>
+    <color name="bb_dark">#17201B</color>
+    <color name="bb_background">#F2F5EF</color>
+    <color name="bb_soft">#E3EEDC</color>
+    <color name="bb_nav_indicator">#DDEBD5</color>
+    <color name="bb_text">#121A15</color>
+    <color name="bb_text_secondary">#66706A</color>
+    <color name="bb_on_dark_secondary">#A9B5AD</color>
+    <color name="bb_pill">#24372B</color>
+    <color name="bb_track">#E6EAE4</color>
+    <color name="bb_bar_light">#CFE3C4</color>
+    <color name="bb_bar_dark">#3E5A44</color>
+    <!--  one main + one light color per bin  -->
+    <color name="bin_recycling">#1F5FBF</color>
+    <color name="bin_recycling_bg">#E4EEFB</color>
+    <color name="bin_compost">#2E7D32</color>
+    <color name="bin_compost_bg">#E3F1E1</color>
+    <color name="bin_garbage">#3B403D</color>
+    <color name="bin_garbage_bg">#ECEDEC</color>
+    <color name="bin_special">#C0392B</color>
+    <color name="bin_special_bg">#FBE6E3</color>
+    <color name="guide_yellow">#8A6A00</color>
+    <color name="guide_yellow_bg">#FBF1C7</color>
 </resources>
