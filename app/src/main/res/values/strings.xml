@@ -31,7 +31,7 @@
     <string name="scan_headline">One small scan. A better choice.</string>
     <string name="scan_body">Center one item inside the frame.</string>
     <string name="scan_hint">Good lighting helps BinBuddy identify your item.</string>
-    <string name="scan_private">On-device AI · Photos stay private</string>
+    <string name="scan_private">On-device AI - Photos stay private</string>
     <string name="scan_no_permission">Camera permission is off. You can still pick a photo from your gallery.</string>
     <string name="scan_error">Could not take the photo. Try again.</string>
     <string name="scan_capture">Take photo</string>
@@ -82,5 +82,5 @@
     <string name="about_private_body">Powered by Google ML Kit Image Labeling. Scanning works offline and your photos stay on your device.</string>
     <string name="about_team">Meet the team</string>
     <string name="about_group">Group 4</string>
-    <string name="about_footer">INFO-5126 · Mobile Development Advanced</string>
+    <string name="about_footer">INFO-5126 - Mobile Development Advanced</string>
 </resources>

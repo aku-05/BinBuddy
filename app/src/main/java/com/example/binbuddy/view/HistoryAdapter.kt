@@ -34,7 +34,7 @@ class HistoryAdapter(private val onLongClick: (ScanItem) -> Unit) :
 
         holder.binding.apply {
             textViewItemName.text = scan.itemName
-            textViewDetails.text = "${scan.category} · ${dateFormat.format(Date(scan.timestamp))}"
+            textViewDetails.text = "${scan.category} - ${dateFormat.format(Date(scan.timestamp))}"
             textViewDetails.setTextColor(main)
 
             val photo = PhotoLoader.load(scan.imagePath, 4)

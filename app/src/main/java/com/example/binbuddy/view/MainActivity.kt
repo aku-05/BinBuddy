@@ -69,7 +69,7 @@ class MainActivity : AppCompatActivity() {
                 "MMM d, h:mm a",
                 Locale.getDefault()
             ).format(Date(latest.timestamp))
-            binding.textViewLatestDetails.text = "${latest.category} · $time"
+            binding.textViewLatestDetails.text = "${latest.category} - $time"
 
             val photo = PhotoLoader.load(latest.imagePath, 4)
             if (photo != null) {

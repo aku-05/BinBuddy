@@ -35,7 +35,7 @@ class AboutActivity : AppCompatActivity() {
                 val row =
                     ItemTeamMemberBinding.inflate(layoutInflater, binding.teamContainer, false)
                 row.textViewMemberName.text = member.name
-                row.textViewMemberDetails.text = "${member.studentNumber} · ${member.section}"
+                row.textViewMemberDetails.text = "${member.studentNumber} - ${member.section}"
                 binding.teamContainer.addView(row.root)
             }
         }

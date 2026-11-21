@@ -150,7 +150,7 @@ object BinRules {
         BinRule(
             listOf("Plastic", "Container", "Tupperware", "Yogurt"),
             "Plastic container",
-            "Plastic #1–#7",
+            "Plastic #1-#7",
             BinCategory.RECYCLING,
             rinseSteps
         ),
