@@ -11,6 +11,8 @@ import com.example.binbuddy.model.ScanItem
 import com.example.binbuddy.model.ScanRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
+import java.io.File
+
 class HistoryViewModel(application: Application) : AndroidViewModel(application) {
 
     companion object {
@@ -48,13 +50,18 @@ class HistoryViewModel(application: Application) : AndroidViewModel(application)
 
     fun delete(scan: ScanItem) = viewModelScope.launch(Dispatchers.IO) {
         repository.delete(scan)
+        // delete the photo too
+        if (scan.imagePath != null) {
+            File(scan.imagePath).delete()
+        }
     }
 
     private fun applyFilter() {
         val list = allScans.value ?: listOf()
         shownScans.value = list.filter { scan ->
             val categoryOk = category == ALL || scan.category == category
-            val searchOk = searchText.isEmpty() || scan.itemName.contains(searchText, ignoreCase = true)
+            val searchOk =
+                searchText.isEmpty() || scan.itemName.contains(searchText, ignoreCase = true)
             categoryOk && searchOk
         }
     }

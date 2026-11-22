@@ -17,6 +17,7 @@ import com.example.binbuddy.viewmodel.MainViewModel
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
+
 class MainActivity : AppCompatActivity() {
     lateinit var binding: ActivityMainBinding
     private lateinit var viewModel: MainViewModel
@@ -43,9 +44,18 @@ class MainActivity : AppCompatActivity() {
 
     private fun showStats(stats: ImpactStats) {
         binding.textViewWeekCount.text = stats.weekTotal.toString()
-        val bars = listOf(binding.weekBar0, binding.weekBar1, binding.weekBar2, binding.weekBar3,
-                          binding.weekBar4, binding.weekBar5, binding.weekBar6)
-        WeekBars.show(this, bars, stats.weekCounts, 44, R.drawable.bg_bar_home, R.drawable.bg_bar_home_today)
+        val bars = listOf(
+            binding.weekBar0, binding.weekBar1, binding.weekBar2, binding.weekBar3,
+            binding.weekBar4, binding.weekBar5, binding.weekBar6
+        )
+        WeekBars.show(
+            this,
+            bars,
+            stats.weekCounts,
+            44,
+            R.drawable.bg_bar_home,
+            R.drawable.bg_bar_home_today
+        )
 
         val latest = stats.latest
         if (latest == null) {
@@ -55,8 +65,11 @@ class MainActivity : AppCompatActivity() {
             binding.cardLatest.visibility = View.VISIBLE
             binding.textViewNoScans.visibility = View.GONE
             binding.textViewLatestName.text = latest.itemName
-            val time = SimpleDateFormat("MMM d, h:mm a", Locale.getDefault()).format(Date(latest.timestamp))
-            binding.textViewLatestDetails.text = "${latest.category} · $time"
+            val time = SimpleDateFormat(
+                "MMM d, h:mm a",
+                Locale.getDefault()
+            ).format(Date(latest.timestamp))
+            binding.textViewLatestDetails.text = "${latest.category} - $time"
 
             val photo = PhotoLoader.load(latest.imagePath, 4)
             if (photo != null) {
@@ -67,9 +80,19 @@ class MainActivity : AppCompatActivity() {
                 binding.imageViewLatestPhoto.visibility = View.GONE
                 binding.imageViewLatestIcon.visibility = View.VISIBLE
                 binding.imageViewLatestIcon.imageTintList =
-                    ColorStateList.valueOf(ContextCompat.getColor(this, BinStyle.mainColor(latest.category)))
+                    ColorStateList.valueOf(
+                        ContextCompat.getColor(
+                            this,
+                            BinStyle.mainColor(latest.category)
+                        )
+                    )
                 binding.imageViewLatestIcon.backgroundTintList =
-                    ColorStateList.valueOf(ContextCompat.getColor(this, BinStyle.lightColor(latest.category)))
+                    ColorStateList.valueOf(
+                        ContextCompat.getColor(
+                            this,
+                            BinStyle.lightColor(latest.category)
+                        )
+                    )
             }
         }
     }

@@ -138,7 +138,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="Recycling"
+                            android:text="@string/category_recycling"
                             android:textColor="@color/bb_text" />
 
                         <TextView
@@ -170,7 +170,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="Compost"
+                            android:text="@string/category_compost"
                             android:textColor="@color/bb_text" />
 
                         <TextView
@@ -202,7 +202,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="Garbage"
+                            android:text="@string/category_garbage"
                             android:textColor="@color/bb_text" />
 
                         <TextView
@@ -234,7 +234,7 @@
                             android:layout_width="0dp"
                             android:layout_height="wrap_content"
                             android:layout_weight="1"
-                            android:text="Special drop-off"
+                            android:text="@string/category_special"
                             android:textColor="@color/bb_text" />
 
                         <TextView
@@ -286,209 +286,215 @@
                 android:layout_marginTop="12dp"
                 android:orientation="horizontal">
 
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="match_parent"
-                        android:layout_weight="1"
-                        android:gravity="bottom|center_horizontal"
-                        android:orientation="vertical">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="bottom|center_horizontal"
+                    android:orientation="vertical">
 
-                        <TextView
-                            android:id="@+id/weekCount0"
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="0" />
+                    <TextView
+                        android:id="@+id/weekCount0"
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0" />
 
-                        <View
-                            android:id="@+id/weekBar0"
-                            android:layout_width="match_parent"
-                            android:layout_height="4dp"
-                            android:layout_marginHorizontal="6dp"
-                            android:layout_marginTop="4dp"
-                            android:background="@drawable/bg_bar" />
+                    <View
+                        android:id="@+id/weekBar0"
+                        android:layout_width="match_parent"
+                        android:layout_height="4dp"
+                        android:layout_marginHorizontal="6dp"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/bg_bar" />
 
-                        <TextView
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="6dp"
-                            android:text="M" />
-                    </LinearLayout>
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="match_parent"
-                        android:layout_weight="1"
-                        android:gravity="bottom|center_horizontal"
-                        android:orientation="vertical">
+                    <TextView
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/day_mon" />
+                </LinearLayout>
 
-                        <TextView
-                            android:id="@+id/weekCount1"
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="0" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="bottom|center_horizontal"
+                    android:orientation="vertical">
 
-                        <View
-                            android:id="@+id/weekBar1"
-                            android:layout_width="match_parent"
-                            android:layout_height="4dp"
-                            android:layout_marginHorizontal="6dp"
-                            android:layout_marginTop="4dp"
-                            android:background="@drawable/bg_bar" />
+                    <TextView
+                        android:id="@+id/weekCount1"
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0" />
 
-                        <TextView
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="6dp"
-                            android:text="T" />
-                    </LinearLayout>
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="match_parent"
-                        android:layout_weight="1"
-                        android:gravity="bottom|center_horizontal"
-                        android:orientation="vertical">
+                    <View
+                        android:id="@+id/weekBar1"
+                        android:layout_width="match_parent"
+                        android:layout_height="4dp"
+                        android:layout_marginHorizontal="6dp"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/bg_bar" />
 
-                        <TextView
-                            android:id="@+id/weekCount2"
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="0" />
+                    <TextView
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/day_tue" />
+                </LinearLayout>
 
-                        <View
-                            android:id="@+id/weekBar2"
-                            android:layout_width="match_parent"
-                            android:layout_height="4dp"
-                            android:layout_marginHorizontal="6dp"
-                            android:layout_marginTop="4dp"
-                            android:background="@drawable/bg_bar" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="bottom|center_horizontal"
+                    android:orientation="vertical">
 
-                        <TextView
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="6dp"
-                            android:text="W" />
-                    </LinearLayout>
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="match_parent"
-                        android:layout_weight="1"
-                        android:gravity="bottom|center_horizontal"
-                        android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/weekCount2"
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0" />
 
-                        <TextView
-                            android:id="@+id/weekCount3"
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="0" />
+                    <View
+                        android:id="@+id/weekBar2"
+                        android:layout_width="match_parent"
+                        android:layout_height="4dp"
+                        android:layout_marginHorizontal="6dp"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/bg_bar" />
 
-                        <View
-                            android:id="@+id/weekBar3"
-                            android:layout_width="match_parent"
-                            android:layout_height="4dp"
-                            android:layout_marginHorizontal="6dp"
-                            android:layout_marginTop="4dp"
-                            android:background="@drawable/bg_bar" />
+                    <TextView
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/day_wed" />
+                </LinearLayout>
 
-                        <TextView
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="6dp"
-                            android:text="T" />
-                    </LinearLayout>
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="match_parent"
-                        android:layout_weight="1"
-                        android:gravity="bottom|center_horizontal"
-                        android:orientation="vertical">
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="bottom|center_horizontal"
+                    android:orientation="vertical">
 
-                        <TextView
-                            android:id="@+id/weekCount4"
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="0" />
+                    <TextView
+                        android:id="@+id/weekCount3"
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0" />
 
-                        <View
-                            android:id="@+id/weekBar4"
-                            android:layout_width="match_parent"
-                            android:layout_height="4dp"
-                            android:layout_marginHorizontal="6dp"
-                            android:layout_marginTop="4dp"
-                            android:background="@drawable/bg_bar" />
+                    <View
+                        android:id="@+id/weekBar3"
+                        android:layout_width="match_parent"
+                        android:layout_height="4dp"
+                        android:layout_marginHorizontal="6dp"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/bg_bar" />
 
-                        <TextView
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="6dp"
-                            android:text="F" />
-                    </LinearLayout>
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="match_parent"
-                        android:layout_weight="1"
-                        android:gravity="bottom|center_horizontal"
-                        android:orientation="vertical">
+                    <TextView
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/day_thu" />
+                </LinearLayout>
 
-                        <TextView
-                            android:id="@+id/weekCount5"
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="0" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="bottom|center_horizontal"
+                    android:orientation="vertical">
 
-                        <View
-                            android:id="@+id/weekBar5"
-                            android:layout_width="match_parent"
-                            android:layout_height="4dp"
-                            android:layout_marginHorizontal="6dp"
-                            android:layout_marginTop="4dp"
-                            android:background="@drawable/bg_bar" />
+                    <TextView
+                        android:id="@+id/weekCount4"
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0" />
 
-                        <TextView
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="6dp"
-                            android:text="S" />
-                    </LinearLayout>
-                    <LinearLayout
-                        android:layout_width="0dp"
-                        android:layout_height="match_parent"
-                        android:layout_weight="1"
-                        android:gravity="bottom|center_horizontal"
-                        android:orientation="vertical">
+                    <View
+                        android:id="@+id/weekBar4"
+                        android:layout_width="match_parent"
+                        android:layout_height="4dp"
+                        android:layout_marginHorizontal="6dp"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/bg_bar" />
 
-                        <TextView
-                            android:id="@+id/weekCount6"
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:text="0" />
+                    <TextView
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/day_fri" />
+                </LinearLayout>
 
-                        <View
-                            android:id="@+id/weekBar6"
-                            android:layout_width="match_parent"
-                            android:layout_height="4dp"
-                            android:layout_marginHorizontal="6dp"
-                            android:layout_marginTop="4dp"
-                            android:background="@drawable/bg_bar" />
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="bottom|center_horizontal"
+                    android:orientation="vertical">
 
-                        <TextView
-                            style="@style/BB.Small"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="6dp"
-                            android:text="S" />
-                    </LinearLayout>
+                    <TextView
+                        android:id="@+id/weekCount5"
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0" />
+
+                    <View
+                        android:id="@+id/weekBar5"
+                        android:layout_width="match_parent"
+                        android:layout_height="4dp"
+                        android:layout_marginHorizontal="6dp"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/bg_bar" />
+
+                    <TextView
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/day_sat" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:gravity="bottom|center_horizontal"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/weekCount6"
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0" />
+
+                    <View
+                        android:id="@+id/weekBar6"
+                        android:layout_width="match_parent"
+                        android:layout_height="4dp"
+                        android:layout_marginHorizontal="6dp"
+                        android:layout_marginTop="4dp"
+                        android:background="@drawable/bg_bar" />
+
+                    <TextView
+                        style="@style/BB.Small"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="@string/day_sun" />
+                </LinearLayout>
             </LinearLayout>
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>

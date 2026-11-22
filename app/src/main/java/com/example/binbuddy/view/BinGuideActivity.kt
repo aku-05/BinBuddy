@@ -14,6 +14,7 @@ import com.example.binbuddy.databinding.ActivityBinGuideBinding
 import com.example.binbuddy.databinding.ItemGuideBinding
 import com.example.binbuddy.model.GuideItem
 import com.example.binbuddy.viewmodel.BinGuideViewModel
+
 class BinGuideActivity : AppCompatActivity() {
     lateinit var binding: ActivityBinGuideBinding
     private lateinit var viewModel: BinGuideViewModel

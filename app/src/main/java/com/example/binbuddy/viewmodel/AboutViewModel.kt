@@ -4,6 +4,7 @@ import androidx.lifecycle.MutableLiveData
 import androidx.lifecycle.ViewModel
 import com.example.binbuddy.model.AppInfo
 import com.example.binbuddy.model.TeamMember
+
 class AboutViewModel : ViewModel() {
     var team = MutableLiveData<List<TeamMember>>(AppInfo.team)
 }

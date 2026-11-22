@@ -11,8 +11,9 @@ import com.example.binbuddy.model.ScanItem
 import java.text.SimpleDateFormat
 import java.util.Date
 import java.util.Locale
-class HistoryAdapter(private val onLongClick: (ScanItem) -> Unit)
-    : RecyclerView.Adapter<HistoryAdapter.ScanViewHolder>() {
+
+class HistoryAdapter(private val onLongClick: (ScanItem) -> Unit) :
+    RecyclerView.Adapter<HistoryAdapter.ScanViewHolder>() {
 
     private var scans = listOf<ScanItem>()
     private val dateFormat = SimpleDateFormat("MMM d, h:mm a", Locale.getDefault())
@@ -33,7 +34,7 @@ class HistoryAdapter(private val onLongClick: (ScanItem) -> Unit)
 
         holder.binding.apply {
             textViewItemName.text = scan.itemName
-            textViewDetails.text = "${scan.category} · ${dateFormat.format(Date(scan.timestamp))}"
+            textViewDetails.text = "${scan.category} - ${dateFormat.format(Date(scan.timestamp))}"
             textViewDetails.setTextColor(main)
 
             val photo = PhotoLoader.load(scan.imagePath, 4)

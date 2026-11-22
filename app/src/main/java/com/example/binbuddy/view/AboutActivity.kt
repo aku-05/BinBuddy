@@ -12,6 +12,7 @@ import com.example.binbuddy.R
 import com.example.binbuddy.databinding.ActivityAboutBinding
 import com.example.binbuddy.databinding.ItemTeamMemberBinding
 import com.example.binbuddy.viewmodel.AboutViewModel
+
 class AboutActivity : AppCompatActivity() {
     lateinit var binding: ActivityAboutBinding
     private lateinit var viewModel: AboutViewModel
@@ -31,9 +32,10 @@ class AboutActivity : AppCompatActivity() {
         viewModel.team.observe(this) { team ->
             binding.teamContainer.removeAllViews()
             for (member in team) {
-                val row = ItemTeamMemberBinding.inflate(layoutInflater, binding.teamContainer, false)
+                val row =
+                    ItemTeamMemberBinding.inflate(layoutInflater, binding.teamContainer, false)
                 row.textViewMemberName.text = member.name
-                row.textViewMemberDetails.text = "${member.studentNumber} · ${member.section}"
+                row.textViewMemberDetails.text = "${member.studentNumber} - ${member.section}"
                 binding.teamContainer.addView(row.root)
             }
         }

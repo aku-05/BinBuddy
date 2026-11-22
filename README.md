@@ -1,39 +1,28 @@
-# BinBuddy – source code (Group 4, INFO-5126)
+# BinBuddy
 
-Written in the same style as the class examples
-(MVVMAndLiveData, expense-tracker MVVM + Room, NewYorkTimes MVVM, ThreadsCoroutines, ML Kit demo).
+Group 4 project for INFO-5126 Mobile Development Advanced.
 
-## Where things are (MVVM)
+BinBuddy helps you know which bin your trash goes in. Take a photo of an item
+or pick one from your gallery, and the app uses ML Kit image labeling to tell
+you if it goes in recycling, compost, garbage or special drop-off. Every scan
+is saved in History, and the Impact screen shows how many items you sorted.
 
-| Layer | Folder | What's inside |
-|---|---|---|
-| Model | `model/` | Room (ScanItem, ScanDao, ScanDatabase), ScanRepository, BinRules (our sorting rules), ImpactStats, GuideItem, AppInfo |
-| ViewModel | `viewmodel/` | One ViewModel per screen, `MutableLiveData` / `LiveData`, `viewModelScope` coroutines |
-| View | `view/` | 7 Activities (ViewBinding + `android:onClick`), HistoryAdapter, Helpers |
+## Team
 
-## Who owns what (for the Word document)
+- Pedro Tobar Baires
+- Kamolchanok Sirikulwattananon
+- Javier Onofre Chable
+- Akyikat Kurmanbekobva
 
-| Person | Files |
-|---|---|
-| Pedro | ScanActivity, ScanViewModel, ScanOutput, activity_scan (portrait + land) |
-| Kamolchanok | ResultActivity, ResultViewModel, BinRules, BinCategory, BinGuideActivity, BinGuideViewModel, GuideItem, activity_result (portrait + land), activity_bin_guide, item_step, item_guide |
-| Javier | ScanItem, ScanDao, ScanDatabase, ScanRepository, HistoryActivity, HistoryViewModel, HistoryAdapter, activity_history, item_scan |
-| Akyikat | MainActivity, MainViewModel, ImpactActivity, ImpactViewModel, ImpactStats, AboutActivity, AboutViewModel, AppInfo, Helpers, activity_main, activity_impact, activity_about, view_bottom_nav, theme/colors/strings |
+## How to run
 
-## Where the requirements are used
+1. Open the project in Android Studio and let Gradle sync.
+2. Run it on a real phone if you can. The camera works much better than on the emulator.
 
-- MVVM: every Activity gets its ViewModel with `ViewModelProvider(this)[X::class.java]` and only observes LiveData.
-- ViewBinding: every Activity, the RecyclerView ViewHolder, and the step/guide/team rows.
-- Coroutines: `viewModelScope.launch` + `withContext(Dispatchers.IO / Default)` in ScanViewModel
-  (save photo, shrink photo, ML Kit `.await()`), ResultViewModel (rules + Room insert),
-  HistoryViewModel (Room delete); Room DAO uses `suspend` functions.
-- AI/ML: ML Kit Image Labeling in ScanViewModel; BinRules turns labels into a bin + steps.
-- About activity: AboutActivity (team list comes from AppInfo through AboutViewModel).
-- Portrait + landscape: every screen scrolls; Scan and Result have special `layout-land` versions.
+## Testing
 
-## Testing tip
+Open Logcat and search for `ML Kit label:` to see what ML Kit found in a photo.
 
-Logcat → search `ML Kit label:` to see what ML Kit returned for a photo.
-If an item gives the wrong bin, add that label word to the right rule in `model/BinRules.kt`.
+## Credits
 
-Icons: Material Icons by Google (Apache License 2.0) – cite in the Word document.
+Icons are from Material Icons by Google (Apache License 2.0).

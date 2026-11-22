@@ -24,6 +24,7 @@ import androidx.lifecycle.ViewModelProvider
 import com.example.binbuddy.R
 import com.example.binbuddy.databinding.ActivityScanBinding
 import com.example.binbuddy.viewmodel.ScanViewModel
+
 class ScanActivity : AppCompatActivity() {
     lateinit var binding: ActivityScanBinding
     private lateinit var viewModel: ScanViewModel
@@ -57,7 +58,8 @@ class ScanActivity : AppCompatActivity() {
             insets
         }
         // white status bar icons on the dark background
-        WindowCompat.getInsetsController(window, window.decorView).isAppearanceLightStatusBars = false
+        WindowCompat.getInsetsController(window, window.decorView).isAppearanceLightStatusBars =
+            false
 
         viewModel = ViewModelProvider(this)[ScanViewModel::class.java]
 
@@ -85,14 +87,15 @@ class ScanActivity : AppCompatActivity() {
         }
 
         if (ContextCompat.checkSelfPermission(this, Manifest.permission.CAMERA)
-            == PackageManager.PERMISSION_GRANTED) {
+            == PackageManager.PERMISSION_GRANTED
+        ) {
             startCamera()
         } else {
             cameraPermission.launch(Manifest.permission.CAMERA)
         }
     }
 
-    // CameraX: show the live preview and get ready to take a photo
+    // CameraX shows the live preview and get ready to take a photo
     private fun startCamera() {
         val providerFuture = ProcessCameraProvider.getInstance(this)
         providerFuture.addListener({
@@ -101,7 +104,7 @@ class ScanActivity : AppCompatActivity() {
             preview.setSurfaceProvider(binding.previewView.surfaceProvider)
             imageCapture = ImageCapture.Builder().build()
             val selector = if (useFrontCamera) CameraSelector.DEFAULT_FRONT_CAMERA
-                           else CameraSelector.DEFAULT_BACK_CAMERA
+            else CameraSelector.DEFAULT_BACK_CAMERA
             try {
                 cameraProvider.unbindAll()
                 cameraProvider.bindToLifecycle(this, selector, preview, imageCapture)
@@ -113,7 +116,8 @@ class ScanActivity : AppCompatActivity() {
 
     fun onButtonCapture(view: View) {
         val capture = imageCapture ?: return
-        capture.takePicture(ContextCompat.getMainExecutor(this),
+        capture.takePicture(
+            ContextCompat.getMainExecutor(this),
             object : ImageCapture.OnImageCapturedCallback() {
                 override fun onCaptureSuccess(image: ImageProxy) {
                     val photo = image.toBitmap()
@@ -123,7 +127,8 @@ class ScanActivity : AppCompatActivity() {
                 }
 
                 override fun onError(exception: ImageCaptureException) {
-                    Toast.makeText(this@ScanActivity, R.string.scan_error, Toast.LENGTH_SHORT).show()
+                    Toast.makeText(this@ScanActivity, R.string.scan_error, Toast.LENGTH_SHORT)
+                        .show()
                 }
             })
     }
