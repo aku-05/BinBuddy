@@ -18,24 +18,24 @@
     <string name="category_garbage">Garbage</string>
     <string name="category_special">Special drop-off</string>
     <!--  Home  -->
-    <string name="home_tagline">Small actions. Big difference.</string>
-    <string name="home_headline">A little sorting.\nA greener tomorrow.</string>
+    <string name="home_tagline">Sort your trash the easy way</string>
+    <string name="home_headline">What are you throwing away?</string>
     <string name="home_scan_title">Not sure which bin?</string>
-    <string name="home_scan_body">Snap an item. Get a clear answer.</string>
+    <string name="home_scan_body">Take a photo and we\'ll tell you the bin.</string>
     <string name="home_scan_button">Scan an item</string>
-    <string name="home_week">Your week so far</string>
+    <string name="home_week">This week</string>
     <string name="home_items_sorted">items sorted</string>
-    <string name="home_last_sorted">Last sorted</string>
+    <string name="home_last_sorted">Last scan</string>
     <string name="home_view_history">View history</string>
-    <string name="home_no_scans">Nothing yet. Scan your first item!</string>
+    <string name="home_no_scans">No scans yet.</string>
     <string name="home_guide_title">Find the right bin</string>
-    <string name="home_guide_body">Colors vary. Check your local rules.</string>
+    <string name="home_guide_body">What each bin color means</string>
     <!--  Scan  -->
     <string name="scan_title">Scan an item</string>
-    <string name="scan_headline">One small scan. A better choice.</string>
+    <string name="scan_headline">Take a photo of your item</string>
     <string name="scan_body">Center one item inside the frame.</string>
-    <string name="scan_hint">Good lighting helps BinBuddy identify your item.</string>
-    <string name="scan_private">On-device AI - Photos stay private</string>
+    <string name="scan_hint">Good lighting gives better results.</string>
+    <string name="scan_private">Works offline. Photos stay on your phone.</string>
     <string name="scan_no_permission">Camera permission is off. You can still pick a photo from your gallery.</string>
     <string name="scan_error">Could not take the photo. Try again.</string>
     <string name="scan_capture">Take photo</string>
@@ -43,19 +43,19 @@
     <string name="scan_flip">Switch camera</string>
     <string name="close">Close</string>
     <!--  Result  -->
-    <string name="result_title">Sorting result</string>
-    <string name="result_identified">Item identified</string>
+    <string name="result_title">Result</string>
+    <string name="result_identified">Item</string>
     <string name="result_material">Material: %1$s</string>
-    <string name="result_recommended">Recommended bin</string>
-    <string name="result_before">Before you bin it</string>
-    <string name="result_local_title">Your local rules come first.</string>
-    <string name="result_local_body">Acceptance and bin colors vary by municipality.</string>
+    <string name="result_recommended">Put it in</string>
+    <string name="result_before">Before you throw it out</string>
+    <string name="result_local_title">Check your city\'s rules</string>
+    <string name="result_local_body">What each bin takes can be different in your city.</string>
     <string name="result_scan_again">Scan another item</string>
-    <string name="result_saved">Saved automatically to your history</string>
+    <string name="result_saved">Saved to History</string>
     <!--  History  -->
-    <string name="history_title">Scan history</string>
-    <string name="history_headline">Good habits add up.</string>
-    <string name="history_subtitle">%1$d items sorted. Every choice counts.</string>
+    <string name="history_title">History</string>
+    <string name="history_headline">Your scans</string>
+    <string name="history_subtitle">%1$d items scanned</string>
     <string name="history_search">Search your items</string>
     <string name="history_all">All items</string>
     <string name="history_empty">No items here yet.</string>
@@ -63,12 +63,12 @@
     <string name="history_delete_title">Delete this scan?</string>
     <string name="history_delete_message">%1$s will be removed from your history.</string>
     <!--  Impact  -->
-    <string name="impact_title">Your impact</string>
-    <string name="impact_headline">See the good you do.</string>
-    <string name="impact_body">One item at a time. One habit that lasts.</string>
-    <string name="impact_total_label">Your all-time total</string>
-    <string name="impact_total_text">items sorted\nacross 4 categories</string>
-    <string name="impact_where">Where it all went</string>
+    <string name="impact_title">Impact</string>
+    <string name="impact_headline">Your stats</string>
+    <string name="impact_body">How many items you sorted into each bin.</string>
+    <string name="impact_total_label">Total</string>
+    <string name="impact_total_text">items sorted</string>
+    <string name="impact_where">By bin</string>
     <string name="impact_all_time">All time</string>
     <string name="impact_this_week">This week</string>
     <string name="impact_week_items">%1$d items</string>
@@ -81,17 +81,17 @@
     <string name="day_sun">S</string>
     <!--  Bin guide  -->
     <string name="guide_title">Bin color guide</string>
-    <string name="guide_headline">Colors are only a clue.</string>
-    <string name="guide_body">Rules vary by city and municipality.\nAlways check your local guidelines.</string>
-    <string name="guide_note">Your municipality\'s rules always take priority over these common color meanings.</string>
+    <string name="guide_headline">What the colors mean</string>
+    <string name="guide_body">Bin colors are different in each city.\nCheck your city\'s website to be sure.</string>
+    <string name="guide_note">Your city\'s rules come first.</string>
     <!--  About  -->
     <string name="about_title">About BinBuddy</string>
-    <string name="about_tagline">Your everyday sorting sidekick.</string>
-    <string name="about_headline">Less guessing. Better sorting.</string>
-    <string name="about_body">Take a photo or choose one from your gallery. Get a disposal category and a useful tip, then follow your progress in History and Impact.</string>
-    <string name="about_private_title">On your phone. Not in the cloud.</string>
-    <string name="about_private_body">Powered by Google ML Kit Image Labeling. Scanning works offline and your photos stay on your device.</string>
-    <string name="about_team">Meet the team</string>
+    <string name="about_tagline">A recycling helper app</string>
+    <string name="about_headline">What the app does</string>
+    <string name="about_body">Take a photo of an item or pick one from your gallery. The app tells you which bin it goes in and gives you a tip. Your scans are saved in History and counted in Impact.</string>
+    <string name="about_private_title">Works offline</string>
+    <string name="about_private_body">We use Google ML Kit Image Labeling. It runs on the phone, so your photos are never uploaded.</string>
+    <string name="about_team">Team</string>
     <string name="about_group">Group 4</string>
     <string name="about_footer">INFO-5126 - Mobile Development Advanced</string>
 </resources>
